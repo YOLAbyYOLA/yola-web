@@ -19,6 +19,6 @@ if (!(Test-Path $FILE)) { Write-Host "[X] Fallo la descarga" -ForegroundColor Re
 Write-Host "Iniciando YOLA..."
 Start-Process -FilePath $FILE -ArgumentList "start --port 7779 --foreground" -WorkingDirectory $DEST
 Start-Sleep -Seconds 4
-Write-Host "Abriendo el YOLA OS..."
+Write-Host "Abriendo YOLA..."
 Start-Process "http://localhost:7779/ui/"
 Write-Host "YOLA viva. Pega tu key o nace la tuya. La conquista es todos los dias." -ForegroundColor Green

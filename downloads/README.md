@@ -15,7 +15,7 @@
 | Producto | Cómo se obtiene |
 |---|---|
 | **YOLA Secrets** (Secret Manager) | Repo `NO-OPEN-YOLA/yola-secrets` → `install.ps1` (compila e instala CLI + app) |
-| **YOLA OS / daemon** | Release 24.09 (GitHub Releases, firmado) |
+| **YOLA / daemon** | Release 24.09 (GitHub Releases, firmado) |
 
 ## ⚠️ Integridad
 

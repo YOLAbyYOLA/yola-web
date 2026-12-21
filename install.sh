@@ -83,7 +83,7 @@ if ! curl -fsSL "$URL" -o "$DEST" 2>/dev/null; then
   echo -e "${YELLOW}📦 YOLA CLI todavía no está publicado como binario.${NC}"
   echo -e "   El binario oficial estará disponible en la release ${BOLD}24.09.2026${NC}."
   echo -e "   Patrón de URL: ${DIM}$URL${NC}"
-  echo -e "   Mientras tanto podés usar la UI web: ${DIM}https://yolabysayri.com/yola-os/${NC}"
+  echo -e "   Mientras tanto podés ver el producto en: ${DIM}https://no-open-yola.org/${NC}"
   exit 1
 fi
 

@@ -12,10 +12,10 @@ Un sistema operativo personal — ventanas, apps, terminal, chat con tu cerebro 
 que corre en TU equipo. Cada instalación de YOLA es un **cuerpo** de tu cuenta:
 PC, teléfono, kiosk. Todos sincronizan **localmente**; el `.com` es solo el portal.
 
-## 🚀 Probar en vivo
+## 🚀 Dónde está YOLA
 
-👉 **[hola-yola](https://www.yolabysayri.com/hola-yola/)** — el OS real corriendo en tu navegador.
-👉 **[Instalar](https://www.yolabysayri.com/instalar)** — gratis, sin nube, sin instalar nada extra.
+👉 **[La casa de Sayri](https://www.yolabysayri.com/)** — historia, proceso y mecenazgo.
+👉 **[Web oficial del producto](https://no-open-yola.org/)** — instalar, cuenta y docs.
 
 ## 🏗️ Arquitectura
 
@@ -23,7 +23,7 @@ PC, teléfono, kiosk. Todos sincronizan **localmente**; el `.com` es solo el por
 yola-daemon (Rust) → yola-agent-runtime → yola-core
         │  motor · bridge HTTP/SSE · browser · voz · memoria
         ▼
-si-yola = YOLA OS (escritorio web)
+si-yola = YOLA (escritorio web)
         │
         ├─ yola-desktop (Tauri: doble clic → YOLA viva)
         ├─ yola-android (APK: descubre tu YOLA por red)
@@ -38,7 +38,7 @@ si-yola = YOLA OS (escritorio web)
 
 | Producto | Qué es |
 |---|---|
-| **YOLA OS** | El escritorio completo + motor |
+| **YOLA** | El escritorio completo + motor |
 | **YOLA Guard** | Vault + escudo + vigilante de tu entorno IA |
 | **YOLA Code** | El editor nativo (patrón de 2 naturalezas) |
 | **Stockhunat** | Herramientas SUNAT (XML UBL 2.1, 6/6 aceptados) |
@@ -55,7 +55,7 @@ patrocinador o realizar una aportación voluntaria.
 - 🥈 **Backer ($20):** mención destacada + insignia *Early Supporter* en la web oficial.
 - 🥇 **Sponsor ($100+):** logo/enlace oficial en el footer de la plataforma.
 
-👉 **[Apoyar el proyecto](https://www.yolabysayri.com/hola-yola)**
+👉 **[Apoyar el proyecto](https://www.yolabysayri.com/donar)**
 
 > **Términos de aportación voluntaria:** los pagos realizados son aportes
 > voluntarios y donaciones de mecenazgo para el soporte y desarrollo del
